@@ -1,0 +1,3 @@
+[submodule "chess-engine-c"]
+	path = chess-engine-c
+	url = https://github.com/alexjercan/chess-engine-c.git

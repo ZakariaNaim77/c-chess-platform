@@ -1,0 +1,15 @@
+# Compiled binaries and debug symbols
+serveur/serveur
+client/client
+mon_jeu
+*.o
+*.dSYM/
+
+# Runtime data files
+comptes.txt
+historique.txt
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
